@@ -1,0 +1,399 @@
+{
+  "product": "bearingrul",
+  "trl_claim": "TRL5 \u2014 integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.",
+  "datasets": {
+    "primary": "NASA IMS (Lee et al. 2007) feature tables test1/2/3",
+    "external": [
+      "XJTU-SY",
+      "FEMTO/PRONOSTIA"
+    ]
+  },
+  "leave_one_run_out": {
+    "test1": {
+      "n": 8624,
+      "mae": 1355.6910307602107,
+      "rmse": 1843.6851772678472,
+      "lower_bound_coverage": 0.8656076066790352,
+      "point_overestimate_rate": 0.5177411873840445,
+      "conformal_q": 3037.3092646784285,
+      "operational_replay": [
+        {
+          "bearing": 1,
+          "n_steps": 2156,
+          "mean_infer_latency_ms": 0.0012039290352479507,
+          "alerts": 1854,
+          "false_early_alerts": 156,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.21211512713761832,
+          "final_lower_bound": -3613.851792403993,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 2,
+          "n_steps": 2156,
+          "mean_infer_latency_ms": 0.0007987662337522451,
+          "alerts": 2155,
+          "false_early_alerts": 431,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.5429243022033277,
+          "final_lower_bound": -3562.702897105352,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 3,
+          "n_steps": 2156,
+          "mean_infer_latency_ms": 0.0009300839517727616,
+          "alerts": 2156,
+          "false_early_alerts": 431,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.22241079416192083,
+          "final_lower_bound": -2585.7858421086153,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 4,
+          "n_steps": 2156,
+          "mean_infer_latency_ms": 0.000873019480509432,
+          "alerts": 762,
+          "false_early_alerts": 15,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.16450667018704054,
+          "final_lower_bound": -2723.582446665272,
+          "final_true_rul": 0.0
+        }
+      ]
+    },
+    "test2": {
+      "n": 3936,
+      "mae": 3651.342031546587,
+      "rmse": 3946.4519502772423,
+      "lower_bound_coverage": 0.5279471544715447,
+      "point_overestimate_rate": 1.0,
+      "conformal_q": 3991.4092969310586,
+      "operational_replay": [
+        {
+          "bearing": 1,
+          "n_steps": 984,
+          "mean_infer_latency_ms": 0.0012473130081456644,
+          "alerts": 700,
+          "false_early_alerts": 136,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.2730416602349314,
+          "final_lower_bound": 612.3520641202185,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 2,
+          "n_steps": 984,
+          "mean_infer_latency_ms": 0.0011405589430600548,
+          "alerts": 97,
+          "false_early_alerts": 0,
+          "late_alert_failure": 1,
+          "drift_mae_ratio_last50_over_first50": 0.39670603586363196,
+          "final_lower_bound": 818.6754401830694,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 3,
+          "n_steps": 984,
+          "mean_infer_latency_ms": 0.0010627012195541506,
+          "alerts": 183,
+          "false_early_alerts": 45,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.566746966341438,
+          "final_lower_bound": 818.6754401830694,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 4,
+          "n_steps": 984,
+          "mean_infer_latency_ms": 0.0010911595528411667,
+          "alerts": 842,
+          "false_early_alerts": 195,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 2.813769900177836,
+          "final_lower_bound": 1576.2695267092604,
+          "final_true_rul": 0.0
+        }
+      ]
+    },
+    "test3": {
+      "n": 25296,
+      "mae": 2632.6987140547735,
+      "rmse": 3164.284729808848,
+      "lower_bound_coverage": 0.999920936116382,
+      "point_overestimate_rate": 0.0987112586970272,
+      "conformal_q": 1279.1711409162997,
+      "operational_replay": [
+        {
+          "bearing": 1,
+          "n_steps": 6324,
+          "mean_infer_latency_ms": 0.00069638377609314,
+          "alerts": 6324,
+          "false_early_alerts": 1264,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.13646770553840576,
+          "final_lower_bound": -160.24793664314075,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 2,
+          "n_steps": 6324,
+          "mean_infer_latency_ms": 0.0006031445287827472,
+          "alerts": 6324,
+          "false_early_alerts": 1264,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.09308423167221132,
+          "final_lower_bound": -565.4258744057987,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 3,
+          "n_steps": 6324,
+          "mean_infer_latency_ms": 0.0006195917141008341,
+          "alerts": 6324,
+          "false_early_alerts": 1264,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.04203674215920091,
+          "final_lower_bound": -580.7280271225106,
+          "final_true_rul": 0.0
+        },
+        {
+          "bearing": 4,
+          "n_steps": 6324,
+          "mean_infer_latency_ms": 0.0006406424731216412,
+          "alerts": 6324,
+          "false_early_alerts": 1264,
+          "late_alert_failure": 0,
+          "drift_mae_ratio_last50_over_first50": 0.09924668895439695,
+          "final_lower_bound": -331.2515520425562,
+          "final_true_rul": 0.0
+        }
+      ]
+    }
+  },
+  "heldout_test3": {
+    "n": 25296,
+    "mae": 2632.6987140547735,
+    "rmse": 3164.284729808848,
+    "lower_bound_coverage": 0.999920936116382,
+    "point_overestimate_rate": 0.0987112586970272,
+    "conformal_q": 1279.1711409162997,
+    "operational_replay_bearing3": {
+      "n_steps": 6324,
+      "mean_infer_latency_ms": 0.000663952877931084,
+      "alerts": 6324,
+      "false_early_alerts": 1264,
+      "late_alert_failure": 0,
+      "drift_mae_ratio_last50_over_first50": 0.04203674215920091,
+      "final_lower_bound": -580.7280271225106,
+      "final_true_rul": 0.0
+    }
+  },
+  "external_validation": {
+    "xjtu": {
+      "n_units": 15,
+      "macro_mae": 441.2175049011612,
+      "macro_lower_bound_coverage": 1.0,
+      "units_sample": [
+        {
+          "n": 123,
+          "mae": 446.76989915584807,
+          "rmse": 458.95763059876026,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.959349593495935,
+          "conformal_q": 1279.1711409162997,
+          "unit": "xjtu:Bearing1_1",
+          "replay": {
+            "n_steps": 123,
+            "mean_infer_latency_ms": 0.004468390243789876,
+            "alerts": 123,
+            "false_early_alerts": 24,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 1.2512001002185953,
+            "final_lower_bound": -809.1060839682332,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 161,
+          "mae": 274.99564824190026,
+          "rmse": 310.92191832297084,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.8695652173913043,
+          "conformal_q": 1279.1711409162997,
+          "unit": "xjtu:Bearing1_2",
+          "replay": {
+            "n_steps": 161,
+            "mean_infer_latency_ms": 0.0037742173910560242,
+            "alerts": 161,
+            "false_early_alerts": 32,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 1.2154606611228302,
+            "final_lower_bound": -1136.1215987267678,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 158,
+          "mae": 345.0249470461792,
+          "rmse": 371.85242069374607,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.5632911392405063,
+          "conformal_q": 1279.1711409162997,
+          "unit": "xjtu:Bearing1_3",
+          "replay": {
+            "n_steps": 158,
+            "mean_infer_latency_ms": 0.0032895000000320853,
+            "alerts": 158,
+            "false_early_alerts": 31,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 1.3296389673969184,
+            "final_lower_bound": -1136.1215987267678,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 122,
+          "mae": 207.16277760026585,
+          "rmse": 226.91111011766978,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.14754098360655737,
+          "conformal_q": 1279.1711409162997,
+          "unit": "xjtu:Bearing1_4",
+          "replay": {
+            "n_steps": 122,
+            "mean_infer_latency_ms": 0.004205606557184555,
+            "alerts": 122,
+            "false_early_alerts": 24,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.7091948043694264,
+            "final_lower_bound": -905.2896002753092,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 52,
+          "mae": 144.73544833640432,
+          "rmse": 155.74383157680404,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.11538461538461539,
+          "conformal_q": 1279.1711409162997,
+          "unit": "xjtu:Bearing1_5",
+          "replay": {
+            "n_steps": 52,
+            "mean_infer_latency_ms": 0.008994846153926189,
+            "alerts": 52,
+            "false_early_alerts": 10,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 1.0,
+            "final_lower_bound": -1233.4410710891966,
+            "final_true_rul": 0.0
+          }
+        }
+      ]
+    },
+    "femto": {
+      "n_units": 17,
+      "macro_mae": 660.6423493268293,
+      "macro_lower_bound_coverage": 1.0,
+      "units_sample": [
+        {
+          "n": 2803,
+          "mae": 1255.8507119215496,
+          "rmse": 1580.332418174982,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.15947199429183018,
+          "conformal_q": 1279.1711409162997,
+          "unit": "femto:Bearing1_1",
+          "replay": {
+            "n_steps": 2803,
+            "mean_infer_latency_ms": 0.000898681769536413,
+            "alerts": 2803,
+            "false_early_alerts": 560,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.10685094100960407,
+            "final_lower_bound": -904.492786601825,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 871,
+          "mae": 330.3331941495469,
+          "rmse": 413.2186811915659,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.399540757749713,
+          "conformal_q": 1279.1711409162997,
+          "unit": "femto:Bearing1_2",
+          "replay": {
+            "n_steps": 871,
+            "mean_infer_latency_ms": 0.0013909322617562002,
+            "alerts": 871,
+            "false_early_alerts": 174,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.533789396797175,
+            "final_lower_bound": -949.8382043679205,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 2375,
+          "mae": 1009.9279269676526,
+          "rmse": 1254.8202240040384,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.1406315789473684,
+          "conformal_q": 1279.1711409162997,
+          "unit": "femto:Bearing1_3",
+          "replay": {
+            "n_steps": 2375,
+            "mean_infer_latency_ms": 0.0009252332631723746,
+            "alerts": 2375,
+            "false_early_alerts": 475,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.1481547380065646,
+            "final_lower_bound": -809.1060839682332,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 1428,
+          "mae": 794.7977848056283,
+          "rmse": 901.5198489418957,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.22829131652661064,
+          "conformal_q": 1279.1711409162997,
+          "unit": "femto:Bearing1_4",
+          "replay": {
+            "n_steps": 1428,
+            "mean_infer_latency_ms": 0.0008792983193102793,
+            "alerts": 1428,
+            "false_early_alerts": 285,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.3627116860131027,
+            "final_lower_bound": -699.875117926504,
+            "final_true_rul": 0.0
+          }
+        },
+        {
+          "n": 2463,
+          "mae": 1298.6316010143985,
+          "rmse": 1487.181441560988,
+          "lower_bound_coverage": 1.0,
+          "point_overestimate_rate": 0.057247259439707675,
+          "conformal_q": 1279.1711409162997,
+          "unit": "femto:Bearing1_5",
+          "replay": {
+            "n_steps": 2463,
+            "mean_infer_latency_ms": 0.0007717775071144378,
+            "alerts": 2463,
+            "false_early_alerts": 492,
+            "late_alert_failure": 0,
+            "drift_mae_ratio_last50_over_first50": 0.12898075802847647,
+            "final_lower_bound": -904.492786601825,
+            "final_true_rul": 0.0
+          }
+        }
+      ]
+    }
+  }
+}
