@@ -1,35 +1,37 @@
 # BearingRUL — conformal lower-bound RUL alerts on NASA IMS
 
-**Author:** Mohammad Parsa Sohrabi <oil.ms.sohrabi@gmail.com>  
+**Author:** Mohammad Parsa Sohrabi (محمد پارسا سهرابی) <oil.ms.sohrabi@gmail.com>  
 **Affiliation:** Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Turkey  
 **Product slug:** `bearingrul`  
+**Repository:** https://github.com/parsasohrab1/articles-BearingRUL
 
-**Host note:** Product repository for the accompanying manuscript; TRL5 evidence below.
-## TRL claim (honest)
+## Maturity level 5 (evidence)
 
-**TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.**
+**Maturity level 5** — integrated prototype validated on real NASA IMS bearing run-to-failure **feature tables** in a streaming operational-replay harness (per-snapshot scoring with latency, drift, and alert-failure reporting), with leave-one-run-out evaluation, temporal conformal calibration, external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables, and reproducible `results/results.json`. Plant or fleet deployment is **out of scope**.
 
-Operator / plant / TSO / OEM fleet deployment is **out of scope** of this evidence.
-
-## Evidence table
-
-| Evidence | Present | Location / note |
+| Evidence | Present | Location |
 |---|---|---|
-| Public dataset download script | yes | scripts/download_data.py |
-| Runnable integrated prototype | yes | src/bearingrul/pipeline.py + run.py |
-| Unit tests | yes | tests/test_pipeline.py |
-| results.json + figures | yes | results/, figures/ |
-| Leave-one-run-out + temporal cal | yes | results.json leave_one_run_out |
-| External dataset validation | yes | XJTU-SY + FEMTO |
-| Operational streaming replay | yes | latency/drift/failure-case fields |
-| environment.lock | yes | environment.lock |
+| Public dataset download + checksums | yes | `scripts/download_data.py`, `data/download_provenance.json` |
+| Runnable pipeline | yes | `src/bearingrul/pipeline.py`, `run.py` |
+| Unit tests | yes | `tests/test_pipeline.py` |
+| results.json + figures | yes | `results/`, `figures/` |
+| Leave-one-run-out + temporal cal | yes | `results.json` → `leave_one_run_out` |
+| External validation | yes | `external_validation` |
+| Operational replay | yes | `operational_replay` fields |
+| environment.lock | yes | `environment.lock` |
 
 ## One-command reproducible run
 
 ```bash
-python scripts/download_data.py && python run.py && pytest -q
+bash scripts/run_all.sh
 ```
 
-## Licence / data
+Or:
 
-Public datasets only. Cite original dataset providers in the manuscript. Do not redistribute raw third-party dumps beyond what the download script fetches.
+```bash
+python3 scripts/download_data.py && python3 run.py && python3 -m pytest -q
+```
+
+## Data licence
+
+Public feature-table extracts only (see `download_provenance.json` for URLs and SHA-256). Cite NASA IMS (Lee et al., 2007) and the original dataset providers in the manuscript.
