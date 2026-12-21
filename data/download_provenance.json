@@ -1,0 +1,32 @@
+{
+  "accessed_utc": "2026-12-21T11:50:27Z",
+  "files": {
+    "test1_features.csv": {
+      "url": "https://raw.githubusercontent.com/bhavjeetsinghh/ims-bearing-label-free-early-warning/main/data/test1_features.csv",
+      "sha256": "97d53d3b62890966d353e6df1d1031338efd503ff7b0709c1110abb3664c37b7",
+      "bytes": 2407866
+    },
+    "test2_features.csv": {
+      "url": "https://raw.githubusercontent.com/bhavjeetsinghh/ims-bearing-label-free-early-warning/main/data/test2_features.csv",
+      "sha256": "6c7193382a114eed17f8dbba019422e083ef9e35a6a68767e68a64d8909d34f5",
+      "bytes": 550635
+    },
+    "test3_features.csv": {
+      "url": "https://raw.githubusercontent.com/bhavjeetsinghh/ims-bearing-label-free-early-warning/main/data/test3_features.csv",
+      "sha256": "e8665ed23b8cbc5063d0160e770a5523900367e738800a08fe18db577c90c2f3",
+      "bytes": 3544806
+    },
+    "xjtu_features.csv": {
+      "url": "https://raw.githubusercontent.com/bhavjeetsinghh/bearing-early-warning-transfer/main/data/xjtu_features.csv",
+      "sha256": "d62b2f2cd69779436441dd994d692aa6e6409e6e0e12c2c6cdb92e4ebbb703ea",
+      "bytes": 2743163
+    },
+    "femto_features.csv": {
+      "url": "https://raw.githubusercontent.com/bhavjeetsinghh/bearing-early-warning-transfer/main/data/femto_features.csv",
+      "sha256": "b02942f056a9b60bbee822aca1a246135c0207b84be40b83c866c75bd837990d",
+      "bytes": 7931713
+    }
+  },
+  "primary_citation": "Lee, J., et al. (2007). IMS bearing data set, NASA Prognostics CoE.",
+  "feature_table_note": "Per-snapshot RMS, kurtosis, skewness, variance, peak-to-peak from public GitHub feature extracts (not raw waveforms)."
+}
